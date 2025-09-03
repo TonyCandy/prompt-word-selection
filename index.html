@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI写真提示词生成器</title>
+    <link rel="icon" href="app.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="content-wrapper">
+            <!-- 悬浮的结果区域 -->
+            <div class="floating-output-section">
+                <div class="output-header">
+                    <h2>生成的提示词</h2>
+                    <div class="action-buttons">
+                        <button id="copy-btn" class="btn">复制提示</button>
+                        <button id="clear-btn" class="btn">清空</button>
+                        <button id="random-btn" class="btn primary">随机生成</button>
+                        <button id="import-btn" class="btn">导入</button>
+                        <button id="export-btn" class="btn">导出</button>
+
+                    </div>
+                </div>
+                <textarea id="output-text" readonly></textarea>
+                <input type="file" id="import-input" style="display: none;" accept=".json">
+            </div>
+
+            <header>
+                <h1>AI写真提示词生成器</h1>
+                <p>点击下方分类的提示词，组合出专属于你的写真描述</p>
+            </header>
+
+            <main>
+                <div class="categories-section">
+                <!-- 艺术风格分类 -->
+                <div class="category">
+                    <h3>艺术风格</h3>
+                    <div class="tags" data-category="artStyle"></div>
+                </div>
+
+                <!-- 颜色风格分类 -->
+                <div class="category">
+                    <h3>颜色风格</h3>
+                    <div class="tags" data-category="colorStyle"></div>
+                </div>
+
+                <!-- 环境分类 -->
+                <div class="category">
+                    <h3>环境</h3>
+                    <div class="tags" data-category="environment"></div>
+                </div>
+
+                <!-- 季节分类 -->
+                <div class="category">
+                    <h3>季节</h3>
+                    <div class="tags" data-category="season"></div>
+                </div>
+
+                <!-- 光线分类 -->
+                <div class="category">
+                    <h3>光线</h3>
+                    <div class="tags" data-category="lighting"></div>
+                </div>
+
+                <!-- 特效分类 -->
+                <div class="category">
+                    <h3>特效</h3>
+                    <div class="tags" data-category="effect"></div>
+                </div>
+
+                <!-- 视角/构图分类 -->
+                <div class="category">
+                    <h3>视角/构图</h3>
+                    <div class="tags" data-category="perspective"></div>
+                </div>
+
+                <!-- 姿势分类 -->
+                <div class="category">
+                    <h3>姿势</h3>
+                    <div class="tags" data-category="pose"></div>
+                </div>
+
+                <!-- 发型分类 -->
+                <div class="category">
+                    <h3>发型</h3>
+                    <div class="tags" data-category="hairstyle"></div>
+                </div>
+
+                <!-- 表情分类 -->
+                <div class="category">
+                    <h3>表情</h3>
+                    <div class="tags" data-category="expression"></div>
+                </div>
+
+                <!-- 妆容分类 -->
+                <div class="category">
+                    <h3>妆容</h3>
+                    <div class="tags" data-category="makeup"></div>
+                </div>
+
+                <!-- 上衣分类 -->
+                <div class="category">
+                    <h3>上衣</h3>
+                    <div class="tags" data-category="top"></div>
+                </div>
+
+                <!-- 下装分类 -->
+                <div class="category">
+                    <h3>下装</h3>
+                    <div class="tags" data-category="bottom"></div>
+                </div>
+
+                <!-- 鞋子分类 -->
+                <div class="category">
+                    <h3>鞋子</h3>
+                    <div class="tags" data-category="shoes"></div>
+                </div>
+
+                <!-- 材质/质感分类 -->
+                <div class="category">
+                    <h3>材质/质感</h3>
+                    <div class="tags" data-category="material"></div>
+                </div>
+
+                <!-- 画质/细节分类 -->
+                <div class="category">
+                    <h3>画质/细节</h3>
+                    <div class="tags" data-category="quality"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+            <p>© 2023 AI写真提示词生成器 | 设计与开发</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
